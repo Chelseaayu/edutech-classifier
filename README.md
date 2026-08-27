@@ -35,7 +35,7 @@ Dari dashboard ini, stakeholder dapat memantau secara langsung persentase kelulu
 ## Menjalankan Sistem Machine Learning
 Prototipe sistem machine learning menggunakan Streamlit, yang memuat formulir prediksi interaktif untuk memprediksi apakah seorang mahasiswa rentan *dropout* berdasarkan beberapa fitur.
 
-**Tautan Prototipe Streamlit Cloud:** [Tautan Prototype Streamlit (Isi setelah deploy)](https://streamlit.io/cloud)  
+**Tautan Prototipe Streamlit Cloud:** [Tautan Prototype Streamlit (Isi setelah deploy)]([https://streamlit.io/cloud](https://edutech-classifier-bfhrnmp7tumewgmqdrgp4d.streamlit.app/)  
 *(Catatan: Silakan deploy aplikasi ke Streamlit Cloud dan ganti tautan di atas)*
 
 Untuk menjalankan prototipe secara lokal di komputer:
